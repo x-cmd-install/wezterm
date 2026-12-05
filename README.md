@@ -14,11 +14,11 @@ x install wezterm
 
 ## Code insight
 
-Total: **599,808** lines of code across **790** files in the top 5 languages.
+Total: **599,908** lines of code across **790** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 381,061 | 6,347 | 17,377 | 453 |
+| Rust | 381,161 | 6,359 | 17,389 | 453 |
 | C | 131,659 | 26,601 | 26,933 | 183 |
 | Json | 41,119 | 0 | 0 | 3 |
 | CHeader | 18,668 | 8,734 | 4,208 | 140 |
@@ -33,27 +33,27 @@ Total: **599,808** lines of code across **790** files in the top 5 languages.
 ## Release
 
 - **Latest**: `20240203-110809-5046fc22` (2024-02-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 29,797 · **Forks**: 1,940 · **Open issues**: 4,525 · **Contributors**: 450
+- **Stars**: 29,810 · **Forks**: 1,951 · **Open issues**: 4,527 · **Contributors**: 452
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 851 · **Open PRs**: 450 · **Closed issues**: 2966 · **Open issues**: 1559 · **Commits**: 8756
+- **Releases**: 64 · **Merged PRs**: 853 · **Open PRs**: 453 · **Closed issues**: 2968 · **Open issues**: 1559 · **Commits**: 8758
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 17 | 66 | 9 | 23 | 37 |
-| last60d | 2026-10-05 | 0 | 18 | 99 | 11 | 47 | 42 |
-| 90d | 2026-09-05 | 0 | 22 | 160 | 16 | 63 | 52 |
-| last180d | 2026-06-07 | 0 | 83 | 241 | 42 | 144 | 164 |
-| 360d | 2025-12-09 | 0 | 120 | 335 | 102 | 266 | 204 |
-| last720d | 2024-12-14 | 0 | 219 | 399 | 291 | 586 | 576 |
+| 30d | 2026-11-05 | 0 | 17 | 69 | 9 | 25 | 39 |
+| last60d | 2026-10-06 | 0 | 18 | 104 | 11 | 49 | 44 |
+| 90d | 2026-09-06 | 0 | 22 | 165 | 16 | 65 | 54 |
+| last180d | 2026-06-08 | 0 | 84 | 245 | 43 | 145 | 166 |
+| 360d | 2025-12-10 | 0 | 122 | 338 | 104 | 263 | 206 |
+| last720d | 2024-12-15 | 0 | 221 | 402 | 293 | 584 | 578 |
 
 ## Release assets
 
@@ -104,6 +104,18 @@ Total: **599,808** lines of code across **790** files in the top 5 languages.
 | [WezTerm-windows-20240203-110809-5046fc22.zip](https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-windows-20240203-110809-5046fc22.zip) | 63.1 MiB | `native/win/x64` |
 | [WezTerm-windows-20240203-110809-5046fc22.zip.sha256](https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-windows-20240203-110809-5046fc22.zip.sha256) | 111 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **102** distros on [repology.org](https://repology.org/project/wezterm). **2** are ✅ on the latest upstream release, **95** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `20240203.110809.5046fc22.r869.g76b606ec5` | ⚠️ outdated |
+| Nix unstable | `0-unstable-2026-11-20` | ⚠️ outdated |
+| Void | `20240203` | ⚠️ outdated |
+| Alpine edge | `20240203.110809` | ⚠️ outdated |
+| openSUSE Tumbleweed | `20240203.110809.5046fc22` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for wezterm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wezterm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -113,4 +125,4 @@ Install metadata for wezterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:49:40Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:33:58Z._
