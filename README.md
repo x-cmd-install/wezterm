@@ -38,22 +38,22 @@ Total: **599,908** lines of code across **790** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29,810 · **Forks**: 1,951 · **Open issues**: 4,527 · **Contributors**: 452
+- **Stars**: 29,831 · **Forks**: 1,959 · **Open issues**: 4,527 · **Contributors**: 452
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 853 · **Open PRs**: 453 · **Closed issues**: 2968 · **Open issues**: 1559 · **Commits**: 8758
+- **Releases**: 64 · **Merged PRs**: 853 · **Open PRs**: 454 · **Closed issues**: 2968 · **Open issues**: 1559 · **Commits**: 8758
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 17 | 69 | 9 | 25 | 39 |
-| last60d | 2026-10-06 | 0 | 18 | 104 | 11 | 49 | 44 |
-| 90d | 2026-09-06 | 0 | 22 | 165 | 16 | 65 | 54 |
-| last180d | 2026-06-08 | 0 | 84 | 245 | 43 | 145 | 166 |
-| 360d | 2025-12-10 | 0 | 122 | 338 | 104 | 263 | 206 |
-| last720d | 2024-12-15 | 0 | 221 | 402 | 293 | 584 | 578 |
+| 30d | 2026-11-06 | 0 | 17 | 73 | 9 | 25 | 0 |
+| last60d | 2026-10-07 | 0 | 18 | 107 | 11 | 48 | 0 |
+| 90d | 2026-09-07 | 0 | 22 | 164 | 16 | 64 | 0 |
+| last180d | 2026-06-09 | 0 | 84 | 246 | 43 | 144 | 0 |
+| 360d | 2025-12-11 | 0 | 122 | 339 | 103 | 263 | 0 |
+| last720d | 2024-12-16 | 0 | 221 | 403 | 292 | 583 | 578 |
 
 ## Release assets
 
@@ -106,7 +106,7 @@ Total: **599,908** lines of code across **790** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **102** distros on [repology.org](https://repology.org/project/wezterm). **2** are ✅ on the latest upstream release, **95** are ⚠️ on an older version.
+Reported by **109** distros on [repology.org](https://repology.org/project/wezterm). **2** are ✅ on the latest upstream release, **102** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -125,4 +125,4 @@ Install metadata for wezterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:33:58Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:30:10Z._
