@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 42321770,
       "digest": null,
-      "download_count": 491724,
+      "download_count": 492427,
       "created_at": "2024-02-03T18:56:13Z",
       "updated_at": "2024-02-03T18:56:14Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-setup.exe"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": null,
-      "download_count": 3407,
+      "download_count": 3475,
       "created_at": "2024-02-03T18:56:13Z",
       "updated_at": "2024-02-03T18:56:13Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-setup.exe.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 41444064,
       "digest": null,
-      "download_count": 10518,
+      "download_count": 10532,
       "created_at": "2024-02-03T18:44:42Z",
       "updated_at": "2024-02-03T18:44:44Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22-src.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": null,
-      "download_count": 2275,
+      "download_count": 2338,
       "created_at": "2024-02-03T18:44:43Z",
       "updated_at": "2024-02-03T18:44:44Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22-src.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 49505472,
       "digest": null,
-      "download_count": 41859,
+      "download_count": 42138,
       "created_at": "2024-02-03T18:44:42Z",
       "updated_at": "2024-02-03T18:44:45Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 120,
       "digest": null,
-      "download_count": 3122,
+      "download_count": 3140,
       "created_at": "2024-02-03T18:44:43Z",
       "updated_at": "2024-02-03T18:44:43Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 169488,
       "digest": null,
-      "download_count": 9845,
+      "download_count": 9884,
       "created_at": "2024-02-03T18:44:42Z",
       "updated_at": "2024-02-03T18:44:42Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage.zsync"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 126,
       "digest": null,
-      "download_count": 2046,
+      "download_count": 2057,
       "created_at": "2024-02-03T18:44:43Z",
       "updated_at": "2024-02-03T18:44:43Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage.zsync.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 30526688,
       "digest": null,
-      "download_count": 2463,
+      "download_count": 2468,
       "created_at": "2024-02-03T18:36:38Z",
       "updated_at": "2024-02-03T18:36:40Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian10.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": null,
-      "download_count": 2056,
+      "download_count": 2066,
       "created_at": "2024-02-03T18:36:38Z",
       "updated_at": "2024-02-03T18:36:39Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian10.deb.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": null,
-      "download_count": 1887,
+      "download_count": 1897,
       "created_at": "2024-02-03T18:36:38Z",
       "updated_at": "2024-02-03T18:36:38Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian10.tar.xz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 30639140,
       "digest": null,
-      "download_count": 1234,
+      "download_count": 1236,
       "created_at": "2024-02-03T18:37:14Z",
       "updated_at": "2024-02-03T18:37:15Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian11.deb"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": null,
-      "download_count": 1854,
+      "download_count": 1864,
       "created_at": "2024-02-03T18:37:14Z",
       "updated_at": "2024-02-03T18:37:14Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian11.deb.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": null,
-      "download_count": 1849,
+      "download_count": 1859,
       "created_at": "2024-02-03T18:37:14Z",
       "updated_at": "2024-02-03T18:37:14Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian11.tar.xz.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 28477484,
       "digest": null,
-      "download_count": 2610,
+      "download_count": 2616,
       "created_at": "2024-02-03T20:42:25Z",
       "updated_at": "2024-02-03T20:42:26Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.arm64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 30714456,
       "digest": null,
-      "download_count": 20951,
+      "download_count": 20971,
       "created_at": "2024-02-03T18:48:10Z",
       "updated_at": "2024-02-03T18:48:10Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.deb"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": null,
-      "download_count": 2062,
+      "download_count": 2074,
       "created_at": "2024-02-03T18:48:10Z",
       "updated_at": "2024-02-03T18:48:10Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.deb.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 30433096,
       "digest": null,
-      "download_count": 890,
+      "download_count": 892,
       "created_at": "2024-02-03T18:48:10Z",
       "updated_at": "2024-02-03T18:48:11Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.tar.xz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": null,
-      "download_count": 1897,
+      "download_count": 1908,
       "created_at": "2024-02-03T18:48:10Z",
       "updated_at": "2024-02-03T18:48:10Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.tar.xz.sha256"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 30703868,
       "digest": null,
-      "download_count": 3907,
+      "download_count": 3909,
       "created_at": "2024-02-03T18:44:42Z",
       "updated_at": "2024-02-03T18:44:44Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu20.04.deb"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": null,
-      "download_count": 1931,
+      "download_count": 1941,
       "created_at": "2024-02-03T18:44:44Z",
       "updated_at": "2024-02-03T18:44:44Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu20.04.deb.sha256"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 30515256,
       "digest": null,
-      "download_count": 6556,
+      "download_count": 6561,
       "created_at": "2024-02-03T18:44:42Z",
       "updated_at": "2024-02-03T18:44:44Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu20.04.tar.xz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 118,
       "digest": null,
-      "download_count": 1938,
+      "download_count": 1948,
       "created_at": "2024-02-03T18:44:44Z",
       "updated_at": "2024-02-03T18:44:44Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu20.04.tar.xz.sha256"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 33303026,
       "digest": null,
-      "download_count": 2212,
+      "download_count": 2229,
       "created_at": "2024-02-03T20:43:43Z",
       "updated_at": "2024-02-03T20:43:44Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu22.04.arm64.deb"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 34300188,
       "digest": null,
-      "download_count": 25913,
+      "download_count": 25964,
       "created_at": "2024-02-03T18:35:47Z",
       "updated_at": "2024-02-03T18:35:48Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu22.04.deb"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": null,
-      "download_count": 3495,
+      "download_count": 3505,
       "created_at": "2024-02-03T18:35:47Z",
       "updated_at": "2024-02-03T18:35:47Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu22.04.deb.sha256"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 30508792,
       "digest": null,
-      "download_count": 7262,
+      "download_count": 7272,
       "created_at": "2024-02-03T18:35:47Z",
       "updated_at": "2024-02-03T18:35:48Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu22.04.tar.xz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 118,
       "digest": null,
-      "download_count": 2075,
+      "download_count": 2084,
       "created_at": "2024-02-03T18:35:47Z",
       "updated_at": "2024-02-03T18:35:47Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu22.04.tar.xz.sha256"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 34561128,
       "digest": null,
-      "download_count": 2137,
+      "download_count": 2146,
       "created_at": "2024-02-03T18:32:26Z",
       "updated_at": "2024-02-03T18:32:27Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.centos8.x86_64.rpm"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 120,
       "digest": null,
-      "download_count": 2488,
+      "download_count": 2498,
       "created_at": "2024-02-03T18:32:26Z",
       "updated_at": "2024-02-03T18:32:27Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.centos8.x86_64.rpm.sha256"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 33867680,
       "digest": null,
-      "download_count": 1822,
+      "download_count": 1829,
       "created_at": "2024-02-03T18:40:32Z",
       "updated_at": "2024-02-03T18:40:33Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.centos9.x86_64.rpm"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 120,
       "digest": null,
-      "download_count": 1822,
+      "download_count": 1831,
       "created_at": "2024-02-03T18:40:32Z",
       "updated_at": "2024-02-03T18:40:32Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.centos9.x86_64.rpm.sha256"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 34102597,
       "digest": null,
-      "download_count": 524,
+      "download_count": 526,
       "created_at": "2024-02-03T18:43:03Z",
       "updated_at": "2024-02-03T18:43:04Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora37.x86_64.rpm"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 121,
       "digest": null,
-      "download_count": 1692,
+      "download_count": 1700,
       "created_at": "2024-02-03T18:43:03Z",
       "updated_at": "2024-02-03T18:43:03Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora37.x86_64.rpm.sha256"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 34185663,
       "digest": null,
-      "download_count": 1117,
+      "download_count": 1120,
       "created_at": "2024-02-03T18:36:37Z",
       "updated_at": "2024-02-03T18:36:38Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora38.x86_64.rpm"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 121,
       "digest": null,
-      "download_count": 1672,
+      "download_count": 1680,
       "created_at": "2024-02-03T18:36:37Z",
       "updated_at": "2024-02-03T18:36:37Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora38.x86_64.rpm.sha256"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 34179903,
       "digest": null,
-      "download_count": 11736,
+      "download_count": 11756,
       "created_at": "2024-02-03T18:40:04Z",
       "updated_at": "2024-02-03T18:40:05Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora39.x86_64.rpm"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 121,
       "digest": null,
-      "download_count": 2208,
+      "download_count": 2216,
       "created_at": "2024-02-03T18:40:04Z",
       "updated_at": "2024-02-03T18:40:04Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora39.x86_64.rpm.sha256"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 102967427,
       "digest": null,
-      "download_count": 395641,
+      "download_count": 396096,
       "created_at": "2024-02-03T18:59:41Z",
       "updated_at": "2024-02-03T18:59:45Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": null,
-      "download_count": 2564,
+      "download_count": 2575,
       "created_at": "2024-02-03T18:59:41Z",
       "updated_at": "2024-02-03T18:59:41Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip.sha256"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 66162319,
       "digest": null,
-      "download_count": 153806,
+      "download_count": 154217,
       "created_at": "2024-02-03T18:56:13Z",
       "updated_at": "2024-02-03T18:56:15Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-windows-20240203-110809-5046fc22.zip"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": null,
-      "download_count": 4833,
+      "download_count": 4891,
       "created_at": "2024-02-03T18:56:13Z",
       "updated_at": "2024-02-03T18:56:14Z",
       "browser_download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-windows-20240203-110809-5046fc22.zip.sha256"
