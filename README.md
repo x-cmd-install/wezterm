@@ -14,7 +14,7 @@ x install wezterm
 
 ## Code insight
 
-Total: **600,593** lines of code across **791** files in the top 5 languages.
+Total: **600,867** lines of code across **791** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,27 +33,27 @@ Total: **600,593** lines of code across **791** files in the top 5 languages.
 ## Release
 
 - **Latest**: `20240203-110809-5046fc22` (2024-02-03)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 29,904 · **Forks**: 1,984 · **Open issues**: 4,535 · **Contributors**: 454
+- **Stars**: 29,918 · **Forks**: 1,988 · **Open issues**: 4,536 · **Contributors**: 454
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 856 · **Open PRs**: 468 · **Closed issues**: 2972 · **Open issues**: 1563 · **Commits**: 8774
+- **Releases**: 64 · **Merged PRs**: 857 · **Open PRs**: 468 · **Closed issues**: 2972 · **Open issues**: 1564 · **Commits**: 8778
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 16 | 78 | 9 | 27 | 47 |
-| last60d | 2026-10-13 | 0 | 19 | 118 | 11 | 50 | 52 |
-| 90d | 2026-09-13 | 0 | 23 | 175 | 16 | 66 | 61 |
-| last180d | 2026-06-15 | 0 | 85 | 255 | 42 | 143 | 179 |
-| 360d | 2025-12-17 | 0 | 125 | 351 | 103 | 266 | 222 |
-| last720d | 2024-12-22 | 0 | 221 | 417 | 288 | 585 | 594 |
+| 30d | 2026-11-13 | 0 | 16 | 78 | 8 | 28 | 39 |
+| last60d | 2026-10-14 | 0 | 20 | 115 | 11 | 48 | 55 |
+| 90d | 2026-09-14 | 0 | 23 | 175 | 15 | 67 | 61 |
+| last180d | 2026-06-16 | 0 | 84 | 255 | 40 | 144 | 169 |
+| 360d | 2025-12-18 | 0 | 126 | 350 | 103 | 267 | 226 |
+| last720d | 2024-12-23 | 0 | 222 | 417 | 286 | 586 | 598 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for wezterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:05:13Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:04:30Z._
