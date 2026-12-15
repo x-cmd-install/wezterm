@@ -33,27 +33,27 @@ Total: **600,881** lines of code across **791** files in the top 5 languages.
 ## Release
 
 - **Latest**: `20240203-110809-5046fc22` (2024-02-03)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 29,930 · **Forks**: 1,993 · **Open issues**: 4,536 · **Contributors**: 455
+- **Stars**: 29,889 · **Forks**: 2,002 · **Open issues**: 4,538 · **Contributors**: 456
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 858 · **Open PRs**: 471 · **Closed issues**: 2973 · **Open issues**: 1563 · **Commits**: 8779
+- **Releases**: 64 · **Merged PRs**: 859 · **Open PRs**: 473 · **Closed issues**: 2973 · **Open issues**: 1565 · **Commits**: 8780
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 16 | 80 | 8 | 23 | 40 |
-| last60d | 2026-10-15 | 0 | 21 | 116 | 12 | 46 | 56 |
-| 90d | 2026-09-15 | 0 | 24 | 176 | 16 | 66 | 62 |
-| last180d | 2026-06-17 | 0 | 85 | 258 | 41 | 143 | 170 |
-| 360d | 2025-12-19 | 0 | 126 | 353 | 103 | 265 | 227 |
-| last720d | 2024-12-24 | 0 | 223 | 419 | 287 | 585 | 599 |
+| 30d | 2026-11-15 | 0 | 17 | 80 | 7 | 24 | 41 |
+| last60d | 2026-10-16 | 0 | 22 | 116 | 12 | 46 | 57 |
+| 90d | 2026-09-16 | 0 | 25 | 177 | 15 | 68 | 63 |
+| last180d | 2026-06-18 | 0 | 85 | 260 | 41 | 145 | 171 |
+| 360d | 2025-12-20 | 0 | 127 | 355 | 103 | 266 | 228 |
+| last720d | 2024-12-25 | 0 | 224 | 421 | 287 | 585 | 600 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for wezterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:49:43Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:41:14Z._
