@@ -38,22 +38,22 @@ Total: **600,979** lines of code across **791** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29,964 · **Forks**: 2,019 · **Open issues**: 4,545 · **Contributors**: 458
+- **Stars**: 30,010 · **Forks**: 2,035 · **Open issues**: 4,546 · **Contributors**: 458
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 861 · **Open PRs**: 481 · **Closed issues**: 2976 · **Open issues**: 1569 · **Commits**: 8782
+- **Releases**: 64 · **Merged PRs**: 861 · **Open PRs**: 488 · **Closed issues**: 2976 · **Open issues**: 1570 · **Commits**: 8782
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 13 | 81 | 9 | 22 | 26 |
-| last60d | 2026-10-22 | 0 | 23 | 125 | 14 | 49 | 58 |
-| 90d | 2026-09-22 | 0 | 27 | 165 | 16 | 70 | 65 |
-| last180d | 2026-06-24 | 0 | 85 | 265 | 43 | 147 | 170 |
-| 360d | 2025-12-26 | 0 | 128 | 362 | 104 | 267 | 230 |
-| last720d | 2024-12-31 | 0 | 226 | 428 | 286 | 584 | 602 |
+| 30d | 2026-11-22 | 0 | 12 | 84 | 8 | 21 | 26 |
+| last60d | 2026-10-23 | 0 | 23 | 132 | 14 | 50 | 58 |
+| 90d | 2026-09-23 | 0 | 27 | 169 | 16 | 71 | 65 |
+| last180d | 2026-06-25 | 0 | 85 | 271 | 42 | 148 | 170 |
+| 360d | 2025-12-27 | 0 | 128 | 369 | 104 | 268 | 230 |
+| last720d | 2025-01-01 | 0 | 226 | 435 | 285 | 582 | 602 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for wezterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:09:28Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:31:21Z._
