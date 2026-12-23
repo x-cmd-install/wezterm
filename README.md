@@ -38,22 +38,22 @@ Total: **600,979** lines of code across **791** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 30,010 · **Forks**: 2,035 · **Open issues**: 4,546 · **Contributors**: 458
+- **Stars**: 30,046 · **Forks**: 2,042 · **Open issues**: 4,549 · **Contributors**: 458
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 861 · **Open PRs**: 488 · **Closed issues**: 2976 · **Open issues**: 1570 · **Commits**: 8782
+- **Releases**: 64 · **Merged PRs**: 861 · **Open PRs**: 493 · **Closed issues**: 2976 · **Open issues**: 1573 · **Commits**: 8782
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 12 | 84 | 8 | 21 | 26 |
-| last60d | 2026-10-23 | 0 | 23 | 132 | 14 | 50 | 58 |
-| 90d | 2026-09-23 | 0 | 27 | 169 | 16 | 71 | 65 |
-| last180d | 2026-06-25 | 0 | 85 | 271 | 42 | 148 | 170 |
-| 360d | 2025-12-27 | 0 | 128 | 369 | 104 | 268 | 230 |
-| last720d | 2025-01-01 | 0 | 226 | 435 | 285 | 582 | 602 |
+| 30d | 2026-11-23 | 0 | 10 | 88 | 6 | 24 | 26 |
+| last60d | 2026-10-24 | 0 | 23 | 135 | 14 | 51 | 58 |
+| 90d | 2026-09-24 | 0 | 27 | 174 | 16 | 74 | 65 |
+| last180d | 2026-06-26 | 0 | 85 | 276 | 42 | 151 | 170 |
+| 360d | 2025-12-28 | 0 | 128 | 374 | 104 | 271 | 230 |
+| last720d | 2025-01-02 | 0 | 224 | 440 | 284 | 585 | 602 |
 
 ## Release assets
 
@@ -104,6 +104,18 @@ Total: **600,979** lines of code across **791** files in the top 5 languages.
 | [WezTerm-windows-20240203-110809-5046fc22.zip](https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-windows-20240203-110809-5046fc22.zip) | 63.1 MiB | `native/win/x64` |
 | [WezTerm-windows-20240203-110809-5046fc22.zip.sha256](https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-windows-20240203-110809-5046fc22.zip.sha256) | 111 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **108** distros on [repology.org](https://repology.org/project/wezterm). **2** are ✅ on the latest upstream release, **101** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `20240203.110809.5046fc22.r869.g76b606ec5` | ⚠️ outdated |
+| Nix unstable | `0-unstable-2026-12-10` | ⚠️ outdated |
+| Void | `20240203` | ⚠️ outdated |
+| Alpine edge | `20240203.110809` | ⚠️ outdated |
+| openSUSE Tumbleweed | `20240203.110809.5046fc22` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for wezterm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wezterm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -113,4 +125,4 @@ Install metadata for wezterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:31:21Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:43:21Z._
