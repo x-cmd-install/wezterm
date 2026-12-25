@@ -89,6 +89,18 @@
     - me@panekj.dev
   licenses:
     - MIT
+- repo: vaur
+  srcname: wezterm-git
+  binname: wezterm-git
+  visiblename: wezterm-git
+  version: 20240203.110809.r1019.gd8534fd
+  origversion: 20240203.110809.r1019.gd8534fd-2
+  status: rolling
+  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer
+  maintainers:
+    - xiota@aur
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: wezterm
@@ -141,13 +153,6 @@
     - me@panekj.dev
   licenses:
     - MIT
-- repo: chocolatey
-  binname: wezterm.install
-  visiblename: Wez's Terminal (Install)
-  version: 20240203.110809.0
-  origversion: null
-  status: outdated
-  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
 - repo: alpine_3_19
   subrepo: community
   srcname: wezterm
@@ -213,6 +218,19 @@
     - me@panekj.dev
   licenses:
     - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: wezterm
+  binname: wezterm-fonts
+  visiblename: wezterm-fonts
+  version: "20240203.110809"
+  origversion: 20240203.110809-r7
+  status: outdated
+  summary: Meta package for fonts bundled in Wezterm
+  maintainers:
+    - matthias@ahouansou.cz
+  licenses:
+    - MIT
 - repo: alpine_3_20
   subrepo: community
   srcname: wezterm
@@ -265,76 +283,81 @@
     - matthias@ahouansou.cz
   licenses:
     - MIT
-- repo: chocolatey
-  binname: wezterm.portable
-  visiblename: Wez's Terminal (Portable)
-  version: 20240203.110809.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: wezterm
+  binname: wezterm-fonts
+  visiblename: wezterm-fonts
+  version: "20240203.110809"
+  origversion: 20240203.110809-r2
+  status: outdated
+  summary: Meta package for fonts bundled in Wezterm
+  maintainers:
+    - matthias@ahouansou.cz
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: wezterm
+  binname: wezterm-mux-server
+  visiblename: wezterm-mux-server
+  version: "20240203.110809"
+  origversion: 20240203.110809-r2
+  status: outdated
+  summary: WezTerm multiplexer server
+  maintainers:
+    - matthias@ahouansou.cz
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: wezterm
+  binname: wezterm-zsh-completion
+  visiblename: wezterm-zsh-completion
+  version: "20240203.110809"
+  origversion: 20240203.110809-r2
+  status: outdated
+  summary: Zsh completions for wezterm
+  maintainers:
+    - matthias@ahouansou.cz
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: wezterm
+  binname: wezterm
+  visiblename: wezterm
+  version: "20240203.110809"
+  origversion: 20240203.110809-r4
+  status: outdated
+  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written in Rust
+  maintainers:
+    - matthias@ahouansou.cz
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: wezterm
+  binname: wezterm-bash-completion
+  visiblename: wezterm-bash-completion
+  version: "20240203.110809"
+  origversion: 20240203.110809-r4
+  status: outdated
+  summary: Bash completions for wezterm
+  maintainers:
+    - matthias@ahouansou.cz
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: wezterm
+  visiblename: wezterm
+  version: 0-unstable-2025-10-14
   origversion: null
   status: outdated
-  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
-- repo: alpine_3_20
-  subrepo: community
-  srcname: wezterm
-  binname: wezterm-fonts
-  visiblename: wezterm-fonts
-  version: "20240203.110809"
-  origversion: 20240203.110809-r2
-  status: outdated
-  summary: Meta package for fonts bundled in Wezterm
+  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
   maintainers:
-    - matthias@ahouansou.cz
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: wezterm
-  binname: wezterm-mux-server
-  visiblename: wezterm-mux-server
-  version: "20240203.110809"
-  origversion: 20240203.110809-r2
-  status: outdated
-  summary: WezTerm multiplexer server
-  maintainers:
-    - matthias@ahouansou.cz
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: wezterm
-  binname: wezterm-zsh-completion
-  visiblename: wezterm-zsh-completion
-  version: "20240203.110809"
-  origversion: 20240203.110809-r2
-  status: outdated
-  summary: Zsh completions for wezterm
-  maintainers:
-    - matthias@ahouansou.cz
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: wezterm
-  binname: wezterm
-  visiblename: wezterm
-  version: "20240203.110809"
-  origversion: 20240203.110809-r4
-  status: outdated
-  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written in Rust
-  maintainers:
-    - matthias@ahouansou.cz
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: wezterm
-  binname: wezterm-bash-completion
-  visiblename: wezterm-bash-completion
-  version: "20240203.110809"
-  origversion: 20240203.110809-r4
-  status: outdated
-  summary: Bash completions for wezterm
-  maintainers:
-    - matthias@ahouansou.cz
+    - miguel.madrid.mencia@gmail.com
+    - sandro.jaeckel@gmail.com
   licenses:
     - MIT
 - repo: alpine_3_21
@@ -387,17 +410,6 @@
   summary: WezTerm multiplexer server
   maintainers:
     - matthias@ahouansou.cz
-  licenses:
-    - MIT
-- repo: arch
-  subrepo: extra
-  srcname: wezterm
-  binname: wezterm
-  visiblename: wezterm
-  version: 20240203.110809.5046fc22.r869.g76b606ec5
-  origversion: 20240203.110809.5046fc22.r869.g76b606ec5-4
-  status: outdated
-  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer
   licenses:
     - MIT
 - repo: alpine_3_21
@@ -465,6 +477,19 @@
     - matthias@ahouansou.cz
   licenses:
     - MIT
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: wezterm
+  binname: wezterm
+  visiblename: wezterm
+  version: "20240203"
+  origversion: "20240203_2"
+  status: outdated
+  summary: GPU-accelerated cross-platform terminal emulator and multiplexer
+  maintainers:
+    - joe@benden.us
+  licenses:
+    - MIT
 - repo: alpine_3_22
   subrepo: community
   srcname: wezterm
@@ -515,18 +540,6 @@
   summary: GPU-accelerated cross-platform terminal emulator and multiplexer written in Rust
   maintainers:
     - matthias@ahouansou.cz
-  licenses:
-    - MIT
-- repo: aur
-  srcname: wezterm-git
-  binname: wezterm-git
-  visiblename: wezterm-git
-  version: 20240203.110809.r1019.gd8534fd
-  origversion: 20240203.110809.r1019.gd8534fd-2
-  status: rolling
-  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer
-  maintainers:
-    - xiota@aur
   licenses:
     - MIT
 - repo: alpine_3_23
@@ -594,6 +607,19 @@
     - matthias@ahouansou.cz
   licenses:
     - MIT
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: wezterm
+  binname: wezterm-terminfo
+  visiblename: wezterm-terminfo
+  version: "20240203"
+  origversion: "20240203_2"
+  status: outdated
+  summary: GPU-accelerated cross-platform terminal emulator and multiplexer - terminfo data
+  maintainers:
+    - joe@benden.us
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: wezterm
@@ -644,17 +670,6 @@
   summary: Common files for WezTerm GUI and multiplexer server
   maintainers:
     - matthias@ahouansou.cz
-  licenses:
-    - MIT
-- repo: artix
-  subrepo: galaxy
-  srcname: wezterm
-  binname: wezterm
-  visiblename: wezterm
-  version: 20240922.151228.2b76c63b
-  origversion: 20240922.151228.2b76c63b-1
-  status: outdated
-  summary: A terminal emulator implemented in Rust, using OpenGL ES 2 for rendering.
   licenses:
     - MIT
 - repo: alpine_3_24
@@ -774,13 +789,6 @@
     - matthias@ahouansou.cz
   licenses:
     - MIT
-- repo: chocolatey
-  binname: wezterm
-  visiblename: Wez's Terminal (Install)
-  version: 20240203.110809.0
-  origversion: null
-  status: outdated
-  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
 - repo: alpine_3_25
   subrepo: community
   srcname: wezterm
@@ -855,19 +863,6 @@
   origversion: 20240203.110809-r7
   status: outdated
   summary: Fish completions for wezterm
-  maintainers:
-    - matthias@ahouansou.cz
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: wezterm
-  binname: wezterm-fonts
-  visiblename: wezterm-fonts
-  version: "20240203.110809"
-  origversion: 20240203.110809-r7
-  status: outdated
-  summary: Meta package for fonts bundled in Wezterm
   maintainers:
     - matthias@ahouansou.cz
   licenses:
@@ -910,6 +905,61 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
+- repo: arch
+  subrepo: extra
+  srcname: wezterm
+  binname: wezterm
+  visiblename: wezterm
+  version: 20240203.110809.5046fc22.r869.g76b606ec5
+  origversion: 20240203.110809.5046fc22.r869.g76b606ec5-4
+  status: outdated
+  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer
+  licenses:
+    - MIT
+- repo: aur
+  srcname: wezterm-git
+  binname: wezterm-git
+  visiblename: wezterm-git
+  version: 20240203.110809.r1019.gd8534fd
+  origversion: 20240203.110809.r1019.gd8534fd-2
+  status: rolling
+  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer
+  maintainers:
+    - xiota@aur
+  licenses:
+    - MIT
+- repo: artix
+  subrepo: galaxy
+  srcname: wezterm
+  binname: wezterm
+  visiblename: wezterm
+  version: 20240922.151228.2b76c63b
+  origversion: 20240922.151228.2b76c63b-1
+  status: outdated
+  summary: A terminal emulator implemented in Rust, using OpenGL ES 2 for rendering.
+  licenses:
+    - MIT
+- repo: chocolatey
+  binname: wezterm
+  visiblename: Wez's Terminal (Install)
+  version: 20240203.110809.0
+  origversion: null
+  status: outdated
+  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
+- repo: chocolatey
+  binname: wezterm.install
+  visiblename: Wez's Terminal (Install)
+  version: 20240203.110809.0
+  origversion: null
+  status: outdated
+  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
+- repo: chocolatey
+  binname: wezterm.portable
+  visiblename: Wez's Terminal (Portable)
+  version: 20240203.110809.0
+  origversion: null
+  status: outdated
+  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
 - repo: chromebrew
   srcname: wezterm
   visiblename: wezterm
@@ -931,6 +981,17 @@
     - vladislav.movchan@gmail.com
   categories:
     - x11
+- repo: nix_stable_26_05
+  srcname: wezterm
+  visiblename: wezterm
+  version: 0-unstable-2026-03-31
+  origversion: null
+  status: outdated
+  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MIT
 - repo: gentoo
   srcname: x11-terms/wezterm
   visiblename: x11-terms/wezterm
@@ -1034,30 +1095,16 @@
     - ZLIB
   categories:
     - x11-terms
-- repo: nix_stable_24_05
-  srcname: wezterm
-  visiblename: wezterm
+- repo: pacstall
+  srcname: wezterm-app
+  binname: wezterm-app
+  visiblename: wezterm-app
   version: 20240203-110809-5046fc22
-  origversion: null
+  origversion: 20240203-110809-5046fc22-1
   status: outdated
-  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
+  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
   maintainers:
-    - sandro.jaeckel@gmail.com
-    - miguel.madrid.mencia@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: wezterm
-  visiblename: wezterm
-  version: 0-unstable-2025-01-03
-  origversion: null
-  status: outdated
-  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - miguel.madrid.mencia@gmail.com
-  licenses:
-    - MIT
+    - smokeythemonkey@posteo.net
 - repo: liguros_develop
   srcname: x11-terms/wezterm
   visiblename: x11-terms/wezterm
@@ -1187,6 +1234,30 @@
   summary: A GPU-accelerated cross-platform terminal emulator and multiplexer (mingw-w64)
   licenses:
     - spdx:MIT
+- repo: nix_stable_24_05
+  srcname: wezterm
+  visiblename: wezterm
+  version: 20240203-110809-5046fc22
+  origversion: null
+  status: outdated
+  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - miguel.madrid.mencia@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: wezterm
+  visiblename: wezterm
+  version: 0-unstable-2025-01-03
+  origversion: null
+  status: outdated
+  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - miguel.madrid.mencia@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_25_05
   srcname: wezterm
   visiblename: wezterm
@@ -1198,29 +1269,6 @@
     - miguel.madrid.mencia@gmail.com
     - sandro.jaeckel@gmail.com
     - thiagokokada@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: wezterm
-  visiblename: wezterm
-  version: 0-unstable-2025-10-14
-  origversion: null
-  status: outdated
-  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
-  maintainers:
-    - miguel.madrid.mencia@gmail.com
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
-  srcname: wezterm
-  visiblename: wezterm
-  version: 0-unstable-2026-03-31
-  origversion: null
-  status: outdated
-  summary: GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
-  maintainers:
-    - sandro.jaeckel@gmail.com
   licenses:
     - MIT
 - repo: nix_stable_26_11
@@ -1267,16 +1315,6 @@
     - (Apache-2.0 OR MIT) AND BSD-3-Clause AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR BSL-1.0 OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 OR MIT OR BSD-2-Clause) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT OR Zlib) AND (MIT OR Unlicense) AND (Apache-2.0 OR Zlib OR MIT) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND LGPL-2.1-only AND MIT AND MPL-2.0 AND WTFPL AND Zlib AND MIT
   categories:
     - Unspecified
-- repo: pacstall
-  srcname: wezterm-app
-  binname: wezterm-app
-  visiblename: wezterm-app
-  version: 20240203-110809-5046fc22
-  origversion: 20240203-110809-5046fc22-1
-  status: outdated
-  summary: A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
-  maintainers:
-    - smokeythemonkey@posteo.net
 - repo: pacstall
   srcname: wezterm-bin
   binname: wezterm-bin
@@ -1365,29 +1403,3 @@
   summary: GPU-accelerated cross-platform terminal emulator and multiplexer
   maintainers:
     - termux@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: wezterm
-  binname: wezterm
-  visiblename: wezterm
-  version: "20240203"
-  origversion: "20240203_2"
-  status: outdated
-  summary: GPU-accelerated cross-platform terminal emulator and multiplexer
-  maintainers:
-    - joe@benden.us
-  licenses:
-    - MIT
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: wezterm
-  binname: wezterm-terminfo
-  visiblename: wezterm-terminfo
-  version: "20240203"
-  origversion: "20240203_2"
-  status: outdated
-  summary: GPU-accelerated cross-platform terminal emulator and multiplexer - terminfo data
-  maintainers:
-    - joe@benden.us
-  licenses:
-    - MIT
